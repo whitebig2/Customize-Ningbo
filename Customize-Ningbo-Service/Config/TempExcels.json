@@ -1,0 +1,93 @@
+[
+  {
+    "sort": 1,
+    "tempname": "平均执法力度",
+    "code": "No01",
+    "subtype": 1, //业务类型
+    "url": "/UpFiles/temp/1_01执法成效_平均执法力度表.xlsx"
+  },
+  {
+    "sort": 2,
+    "tempname": "执法成效-五类案件",
+    "code": "No02",
+    "subtype": 2,
+    "url": "/UpFiles/temp/2_01执法成效_五类案件.xlsx"
+  },
+  {
+    "sort": 3,
+    "tempname": "环境问题跟踪",
+    "code": "No03",
+    "subtype": 3,
+    "url": "/UpFiles/temp/3_01环境问题跟踪表.xlsx"
+  },
+  {
+    "sort": 4,
+    "tempname": "正面清单及培育企业服务值",
+    "code": "No04",
+    "subtype": 4,
+    "url": "/UpFiles/temp/4_01正面清单及培育企业服务值.xlsx"
+  },
+  {
+    "sort": 5,
+    "tempname": "满意度统计",
+    "code": "No05",
+    "subtype": 5,
+    "url": "/UpFiles/temp/5_01满意度统计.xlsx"
+  },
+  {
+    "sort": 6,
+    "tempname": "加减分",
+    "code": "No06",
+    "subtype": 6,
+    "url": "/UpFiles/temp/6_01加减分.xlsx"
+  },
+  {
+    "sort": 7,
+    "tempname": "曝光或挂牌督办问题数",
+    "code": "No07",
+    "subtype": 7,
+    "url": "/UpFiles/temp/7_01曝光或挂牌督办问题数.xlsx"
+  },
+  {
+    "sort": 8,
+    "tempname": "环境信访评估值",
+    "code": "No08",
+    "subtype": 8,
+    "url": "/UpFiles/temp/8_01环境信访评估值.xlsx"
+  },
+  {
+    "sort": 9,
+    "tempname": "执法信息化应用评估值",
+    "code": "No09",
+    "subtype": 9,
+    "url": "/UpFiles/temp/9_01执法信息化应用评估值.xlsx"
+  },
+  {
+    "sort": 10,
+    "tempname": "环境安全评估值",
+    "code": "No10",
+    "subtype": 10,
+    "url": "/UpFiles/temp/10_01环境安全评估值.xlsx"
+  },
+  {
+    "sort": 11,
+    "tempname": "自动监控查处数",
+    "code": "No11",
+    "subtype": 11,
+    "url": "/UpFiles/temp/11_01自动监控查处数.xlsx"
+  },
+  {
+    "sort": 12,
+    "tempname": "执法规范化评估值",
+    "code": "No12",
+    "subtype": 12,
+    "url": "/UpFiles/temp/12_01执法规范化评估值.xlsx"
+  },
+  {
+    "sort": 13,
+    "tempname": "专项行动发现问题汇总",
+    "code": "No13",
+    "subtype": 13,
+    "url": "/UpFiles/temp/13_01专项行动发现问题汇总.xlsx"
+  }
+]

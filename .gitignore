@@ -1,0 +1,19 @@
+﻿################################################################################
+# 此 .gitignore 文件已由 Microsoft(R) Visual Studio 自动创建。
+################################################################################
+
+/.vs
+/Customize-Ningbo-Service/.vs/Customize-Ningbo-Service/v16/.suo
+/Customize-Ningbo-Service/obj
+/Customize-Ningbo-Service/bin
+/Customize-Ningbo-Service/.vs/Customize-Ningbo-Service/DesignTimeBuild/.dtbcache.v2
+/Customize-Ningbo-Service/.vs/Customize-Ningbo-Service/config
+/Customize-Ningbo-Service/Properties/PublishProfiles	
+/Customize-Ningbo-Service/UpFiles/Excle
+/Customize-Ningbo-SXT-Service-Module/obj/Debug/netcoreapp3.1
+/Customize-Ningbo-SXT-Service-Module/obj
+/Customize-Ningbo-SXT-Service-Module/bin/Debug/netcoreapp3.1
+/Customize-Ningbo-SXT-Service-Module/bin/Release/netcoreapp3.1
+/Customize-Ningbo-Service/Properties/PublishProfiles
+/Customize-Ningbo-Service/Customize-Ningbo-Service.csproj.user
+/Customize-Ningbo-Service/Customize-Ningbo-Service.xml
